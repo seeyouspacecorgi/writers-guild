@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+out/
+.commandkit/
+compiled-commandkit.config.mjs
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Databases
+*.db
+*.sqlite*
+*.backup*
+*fixture.json
+
+# Other
+**/.DS_Store
+.temp-example
+*fixture.ts

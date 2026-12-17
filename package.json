@@ -1,0 +1,32 @@
+{
+  "name": "writers-guild",
+  "description": "A Discord Bot for your writing server",
+  "version": "0.3.0",
+  "type": "module",
+  "private": true,
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "commandkit dev",
+    "build": "commandkit build",
+    "start": "commandkit start",
+    "syncDB": "npx tsx ./src/app/utils/sync-database.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@formatjs/intl-durationformat": "^0.12.1",
+    "@napi-rs/canvas": "^1.0.13",
+    "commandkit": "^1.2.6",
+    "discord.js": "^14.27.0",
+    "duration-i18n": "^1.0.0",
+    "sequelize": "^6.37.8",
+    "sqlite3": "^6.0.1"
+  },
+  "allowScripts": {
+    "sqlite3@6.0.1": true,
+    "esbuild@0.28.2": true
+  }
+}
